@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://emmanodes.github.io/KAMYA-EMMANODES-ICT/sitemap.xml
