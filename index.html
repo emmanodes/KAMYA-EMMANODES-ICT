@@ -1,1 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KAMYA EMMA | ICT Services, Internships & Computer Skills Training in Mbale City</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f7fa;
+      color: #1e293b;
+      line-height: 1.6;
+      text-align: center;
+    }
+
+    .page-wrapper {
+      max-width: 1100px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      box-shadow: 0 0 25px rgba(0, 0, 0, 0.06);
+    }
+
+    header {
+      background-color: #ffffff;
+      padding: 20px;
+      border-bottom: 2px solid #e2e8f0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo-link img {
+      height: 60px;
+      width: auto;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+
+    .site-title {
+      font-size: 1.5rem;
+      color: #0f172a;
+      margin-bottom: 12px;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #0369a1;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 6px;
+      transition: background 0.2s;
+    }
+
+    nav a:hover {
+      background-color: #e0f2fe;
+    }
+
+    section {
+      padding: 50px 25px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    h2 {
+      font-size: 1.9rem;
+      color: #0f172a;
+      margin-bottom: 12px;
+    }
+
+    h3 {
+      font-size: 1.25rem;
+      color: #0369a1;
+      margin-bottom: 10px;
+    }
+
+    p {
+      max-width: 780px;
+      margin: 0 auto 16px auto;
+      color: #334155;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #0369a1 100%);
+      color: #ffffff;
+      padding: 60px 25px;
+    }
+
+    .hero h2, .hero p {
+      color: #ffffff;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin: 25px 0;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: transform 0.2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-whatsapp {
+      background-color: #22c55e;
+      color: #ffffff;
+    }
+
+    .btn-secondary {
+      background-color: #ffffff;
+      color: #0f172a;
+    }
+
+    .info-strip {
+      margin-top: 20px;
+      font-size: 0.95rem;
+      background: rgba(255, 255, 255, 0.12);
+      padding: 10px 15px;
+      border-radius: 8px;
+      display: inline-block;
+    }
+
+    .grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 24px;
+      width: 310px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+    }
+
+    .card ul {
+      list-style: none;
+      margin: 15px 0;
+    }
+
+    .card ul li {
+      padding: 5px 0;
+      border-bottom: 1px dashed #cbd5e1;
+      font-size: 0.95rem;
+    }
+
+    .card ul li:last-child {
+      border-bottom: none;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: #0284c7;
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: bold;
+      padding: 4px 10px;
+      border-radius: 20px;
+      margin-bottom: 10px;
+    }
+
+    .stats {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 25px;
+    }
+
+    .stat-box {
+      background: #e0f2fe;
+      color: #0369a1;
+      padding: 18px 24px;
+      border-radius: 10px;
+      min-width: 180px;
+      font-weight: bold;
+    }
+
+    .stat-box span {
+      display: block;
+      font-size: 1.8rem;
+      color: #0f172a;
+    }
+
+    .gallery-card {
+      width: 240px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      object-position: top;
+      display: block;
+    }
+
+    .gallery-card p {
+      padding: 12px 10px;
+      margin: 0;
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: #0f172a;
+    }
+
+    .faq-item {
+      max-width: 750px;
+      margin: 0 auto 18px auto;
+      background: #f8fafc;
+      padding: 18px;
+      border-radius: 10px;
+      border: 1px solid #e2e8f0;
+    }
+
+    .contact-form {
+      max-width: 500px;
+      margin: 25px auto 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .contact-form select,
+    .contact-form input,
+    .contact-form button {
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+      font-size: 1rem;
+      text-align: center;
+    }
+
+    .contact-form button {
+      background-color: #0369a1;
+      color: #ffffff;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+    }
+
+    footer {
+      background-color: #0f172a;
+      color: #cbd5e1;
+      padding: 30px 20px;
+      font-size: 0.9rem;
+    }
+
+    footer p {
+      color: #cbd5e1;
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="page-wrapper">
+
+  <header>
+    <a href="#" class="logo-link">
+      <img src="https://i.postimg.cc/4xJSN48c/IMG-20261201-WA0056.jpg" alt="EMMANODES ICT Logo" />
+    </a>
+    <h1 class="site-title">KAMYA EMMA ICT</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#training">Training</a>
+      <a href="#internship">Internship</a>
+      <a href="#prices">Prices</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>All ICT Solutions, Internships &amp; Practical Computer Skills</h2>
+    <p>We fix computers, set up networks, teach computer skills from zero to pro, and give students real practical internship experience in Mbale City, Pallisa Road (Opposite UCU Gate).</p>
+    <div class="btn-group">
+      <a href="https://wa.me/25678945497" target="_blank" class="btn btn-whatsapp">Chat on WhatsApp</a>
+      <a href="#prices" class="btn btn-secondary">See Prices</a>
+    </div>
+    <div class="info-strip">
+      📍 Mbale City, Pallisa Road (Opposite UCU Gate) | 🕒 Mon - Sat: 8am - 7pm | ✅ Trusted &amp; Affordable
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About KAMYA EMMA</h2>
+    <p>Your trusted ICT partner for everyday people, students, schools, and small businesses in Mbale.</p>
+    <h3>We Make Technology Simple For Everyone</h3>
+    <p>KAMYA EMMA was started to solve a real problem: Many people have computers and phones but don't know how to use them well, and many students finish school without practical skills.</p>
+    <p>We don't just talk theory. We show you, we practice with you, and we make sure you can do it alone after training. Whether you need a laptop fixed today, Wi-Fi installed at home, or a full internship placement - we are here.</p>
+
+    <div class="grid">
+      <div class="card">✔ Friendly, patient teaching for beginners</div>
+      <div class="card">✔ Fast, honest repairs - no hidden charges</div>
+      <div class="card">✔ Practical training, not just certificates</div>
+      <div class="card">✔ Support after service - we follow up</div>
+    </div>
+
+    <div style="margin-top: 35px;">
+      <h3>Why Visit Us in Mbale City?</h3>
+      <p>Conveniently located along <strong>Pallisa Road, Opposite UCU Gate</strong>, making it easy for university students, residents, and businesses to reach us.</p>
+      <p>Bring your laptop for a free checkup, enroll in our next computer class, or register for hands-on field attachment.</p>
+    </div>
+
+    <div class="stats">
+      <div class="stat-box"><span>500+</span>Students Trained</div>
+      <div class="stat-box"><span>300+</span>Computers Repaired</div>
+      <div class="stat-box"><span>100+</span>Interns Placed</div>
+      <div class="stat-box"><span>100%</span>Practical Training</div>
+    </div>
+  </section>
+
+  <section id="services">
+    <h2>All ICT Services</h2>
+    <p>One stop for all your computer and technology needs.</p>
+
+    <div class="grid">
+      <div class="card">
+        <span class="badge">MOST POPULAR</span>
+        <h3>💻 Computer &amp; Laptop Repair</h3>
+        <ul>
+          <li>Slow computer / virus removal</li>
+          <li>Screen, keyboard, battery replacement</li>
+          <li>Charging port &amp; power problems</li>
+          <li>Data recovery &amp; backup</li>
+          <li>Hardware upgrade - RAM, SSD</li>
+        </ul>
+        <strong>Same-day diagnosis available</strong>
+      </div>
+
+      <div class="card">
+        <h3>🪟 Windows &amp; Software Installation</h3>
+        <ul>
+          <li>Windows 10 / 11 Installation</li>
+          <li>Microsoft Office Installation</li>
+          <li>Antivirus &amp; Drivers</li>
+          <li>Software for school / office</li>
+          <li>Password reset &amp; unlocking</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>🌐 Networking &amp; Wi-Fi Setup</h3>
+        <ul>
+          <li>Home &amp; Office Wi-Fi Setup</li>
+          <li>Router configuration</li>
+          <li>LAN cabling &amp; Printer sharing</li>
+          <li>Internet troubleshooting</li>
+          <li>CCTV &amp; basic security setup</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>🛒 ICT Consultancy &amp; Accessories</h3>
+        <ul>
+          <li>Advice before you buy a laptop</li>
+          <li>Best laptop for students / business</li>
+          <li>Chargers, cables, flash drives, mice</li>
+          <li>Computer accessories at fair prices</li>
+          <li>Setup for new businesses &amp; schools</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>🖨 Printing, Typing &amp; Design</h3>
+        <ul>
+          <li>Typing, CVs, assignments</li>
+          <li>Posters, business cards, flyers</li>
+          <li>Photocopy, scanning, lamination</li>
+          <li>Passport photos &amp; documents</li>
+          <li>Basic graphics design</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>📱 Phone &amp; Online Help</h3>
+        <ul>
+          <li>Phone software problems</li>
+          <li>Email, WhatsApp, Google account setup</li>
+          <li>Online applications - jobs, school, URA, etc.</li>
+          <li>Social media for business</li>
+          <li>Online safety training</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Inside Our Lab &amp; Practical Sessions</h2>
+    <p>Real hands-on training, software development, and computer lab sessions in Mbale City.</p>
+
+    <div class="grid">
+      <div class="gallery-card">
+        <img src="https://i.ibb.co/NdbmdvyC/Screenshot-20261201-194526-Gallery.jpg" alt="Dedicated Mentorship & Support" />
+        <p>Dedicated Mentorship &amp; Support</p>
+      </div>
+
+      <div class="gallery-card">
+        <img src="https://i.ibb.co/ZRPw1KY2/Screenshot-20261201-194430-Gallery.jpg" alt="Practical Computer Lab Sessions" />
+        <p>Practical Computer Lab Sessions</p>
+      </div>
+
+      <div class="gallery-card">
+        <img src="https://i.ibb.co/Wvp0Xnhy/Screenshot-20261201-194515-Gallery.jpg" alt="Workstation & Hardware Setup" />
+        <p>Workstation &amp; Hardware Setup</p>
+      </div>
+
+      <div class="gallery-card">
+        <img src="https://i.ibb.co/7JMCyDyy/Screenshot-20261201-194349-Gallery.jpg" alt="Study Resources & Guidance" />
+        <p>Study Resources &amp; Guidance</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="training">
+    <h2>Computer Skills Training</h2>
+    <p>From zero knowledge to confident user. We teach slowly, in simple English, with plenty of practice.</p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>🟢 Beginner - 4 Weeks</h3>
+        <p>For people who have never used a computer.</p>
+        <ul>
+          <li>How to switch on &amp; use mouse/keyboard</li>
+          <li>Typing skills</li>
+          <li>Files, folders &amp; flash drives</li>
+          <li>Internet &amp; Email</li>
+        </ul>
+        <p><strong>Affordable Fees • Certificate included</strong></p>
+      </div>
+
+      <div class="card">
+        <h3>🟡 Microsoft Office - 6 Weeks</h3>
+        <ul>
+          <li>Microsoft Word - Documents, CVs, Letters</li>
+          <li>Microsoft Excel - Tables, Formulas, Budgets</li>
+          <li>Microsoft PowerPoint - Presentations</li>
+          <li>Internet Research &amp; Printing</li>
+        </ul>
+        <p><strong>Affordable Fees • Best for job seekers &amp; students</strong></p>
+      </div>
+
+      <div class="card">
+        <h3>🔵 Advanced &amp; Graphics - 8 Weeks</h3>
+        <ul>
+          <li>Advanced Excel for Office Work</li>
+          <li>Graphics Design - Canva &amp; Photoshop Basics</li>
+          <li>Basic Website Skills</li>
+          <li>Computer Maintenance</li>
+        </ul>
+        <p><strong>Affordable Fees • Best for business &amp; creatives</strong></p>
+      </div>
+    </div>
+
+    <p style="margin-top: 25px;"><strong>Classes:</strong> Morning, Afternoon &amp; Evening | <strong>Mode:</strong> Physical in Mbale City + Online | <strong>Materials:</strong> Free notes &amp; practice exercises</p>
+  </section>
+
+  <section id="internship">
+    <h2>Internship Opportunities</h2>
+    <p>Real practical experience for university &amp; institute students. No sitting idle - you will touch real computers and solve real problems.</p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>🎓 What You Will Learn</h3>
+        <ul>
+          <li>Computer hardware repair (practical)</li>
+          <li>Software installation &amp; troubleshooting</li>
+          <li>Networking &amp; Wi-Fi installation</li>
+          <li>Customer handling &amp; reporting</li>
+          <li>Daily logbook &amp; report writing</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>📋 What We Provide</h3>
+        <ul>
+          <li>Official Internship Placement Letter</li>
+          <li>Daily supervision &amp; mentorship</li>
+          <li>Weekly assessment</li>
+          <li>Final report guidance</li>
+          <li>Certificate + Recommendation Letter</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>📅 Duration &amp; Intake</h3>
+        <ul>
+          <li>1 Month, 2 Months or 3 Months</li>
+          <li>Intake every month</li>
+          <li>Open to: ICT, IT, Computer Science, Business, Education &amp; all courses needing computer skills</li>
+          <li>Apply early - slots are limited</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="btn-group">
+      <a href="#contact" class="btn btn-whatsapp">Apply Now</a>
+    </div>
+  </section>
+
+  <section id="prices">
+    <h2>Our Prices - Fair &amp; Transparent</h2>
+    <p>Contact us for exact price depending on your problem. No hidden charges.</p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Diagnosis</h3>
+        <h2 style="color:#0284c7;">FREE*</h2>
+        <p>We check your computer and tell you the problem and price before we repair.</p>
+        <small>*Free when you repair with us</small>
+      </div>
+
+      <div class="card">
+        <h3>Windows + Office</h3>
+        <h2 style="color:#0284c7;">Call for Price</h2>
+        <p>Full installation with drivers, antivirus &amp; all needed software.</p>
+        <small>Same-day service</small>
+      </div>
+
+      <div class="card">
+        <h3>Computer Training</h3>
+        <h2 style="color:#0284c7;">From UGX 100,000</h2>
+        <p>Depending on course. Payment in installments allowed.</p>
+        <small>Certificate included</small>
+      </div>
+
+      <div class="card">
+        <h3>Internship</h3>
+        <h2 style="color:#0284c7;">Call for Price</h2>
+        <p>Placement + Mentorship + Certificate + Recommendation</p>
+        <small>Monthly intake</small>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What Our Clients Say</h2>
+    <div class="grid">
+      <div class="card">
+        <p>"I came knowing nothing about computers. Now I can type, use Excel and send emails. The teacher is very patient."</p>
+        <strong>- Sarah, Student, Mbale City</strong>
+      </div>
+      <div class="card">
+        <p>"My laptop was very slow. Kamya Emma fixed it the same day and it is now very fast. Very honest price."</p>
+        <strong>- Daniel, Businessman</strong>
+      </div>
+      <div class="card">
+        <p>"My internship here was the best. I repaired real computers every day and my report was easy to write."</p>
+        <strong>- Grace, University Intern</strong>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-item">
+      <p><strong>Q: I have never used a computer. Can I learn?</strong></p>
+      <p>Yes! Most of our students start from zero. We teach slowly and you practice every day.</p>
+    </div>
+    <div class="faq-item">
+      <p><strong>Q: How long does repair take?</strong></p>
+      <p>Most repairs are same-day. If we need a spare part, we will tell you before we start.</p>
+    </div>
+    <div class="faq-item">
+      <p><strong>Q: Do you offer internship for all courses?</strong></p>
+      <p>Yes. If your school requires field attachment, we can help you. We give you a placement letter and supervision.</p>
+    </div>
+    <div class="faq-item">
+      <p><strong>Q: Can I pay in installments for training?</strong></p>
+      <p>Yes. You can pay in parts. Talk to us on WhatsApp and we will agree a plan.</p>
+    </div>
+    <div class="faq-item">
+      <p><strong>Q: Where are you located?</strong></p>
+      <p>We are located in Mbale City along Pallisa Road, opposite UCU Gate. Call or WhatsApp us if you need help finding the exact spot.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Call or WhatsApp KAMYA EMMA Today</h2>
+    <p>Don't wait - Start learning, fix your computer, or book your internship now.</p>
+    <p><strong>📞 078945497 &nbsp; | &nbsp; 📞 0793403872 &nbsp; | &nbsp; 📞 0753626878</strong></p>
+
+    <div class="btn-group">
+      <a href="https://wa.me/25678945497" target="_blank" class="btn btn-whatsapp">💬 Chat on WhatsApp Now</a>
+    </div>
+
+    <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you! Please call or WhatsApp 078945497 / 0793403872 / 0753626878 for immediate assistance.');">
+      <input type="text" placeholder="Your Name" required />
+      <input type="tel" placeholder="Your Phone Number" required />
+      <select required>
+        <option value="">What do you need?</option>
+        <option value="Computer Repair">Computer Repair</option>
+        <option value="Computer Training">Computer Training</option>
+        <option value="Internship Placement">Internship Placement</option>
+        <option value="Wi-Fi / Networking">Wi-Fi / Networking</option>
+        <option value="Other ICT Service">Other ICT Service</option>
+      </select>
+      <button type="submit">Send Request</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>📍 Mbale City, Pallisa Road (Opposite UCU Gate), Uganda | 🕒 Mon - Sat: 8am - 7pm | Sun: Closed</p>
+    <p>© 2026 KAMYA EMMA ICT. All Rights Reserved. | Mbale City, Pallisa Road (Opposite UCU Gate)</p>
+  </footer>
+
+</div>
+
+</body>
+  </html>
